@@ -1,0 +1,5 @@
+User Profile Feature
+
+Display user name
+Display user email
+Update user information
