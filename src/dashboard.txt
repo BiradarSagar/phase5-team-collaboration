@@ -1,0 +1,5 @@
+Dashboard Feature
+
+Display user dashboard
+Display application statistics
+Display recent activities
